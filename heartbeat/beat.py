@@ -36,7 +36,7 @@ def get_weather(adcode):
 
 
 weather_parts = []
-for code in ("430100", "440800"):
+for code in ("430100",):
     w = get_weather(code)
     if w:
         weather_parts.append(w)
